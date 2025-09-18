@@ -6,14 +6,14 @@ def calc_square(numbers):
     print('Calculate square numbers: ')
     for i in numbers:
         # time-delay
-        # time.sleep(2)
+        #time.sleep(2)
         print('square: {} '.format(str(i * i)))
 
 
 def calc_cube(numbers):
     print('Calculate cube numbers: ')
     for i in numbers:
-        # time.sleep(2)
+        #time.sleep(2)
         print('cube: {} '.format(str(i * i * i)))
 
 

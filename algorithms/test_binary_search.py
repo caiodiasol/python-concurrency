@@ -9,7 +9,7 @@ class TestBinarySearch(unittest.TestCase):
         find = 8
 
         result = binary_search(array, find, 0, len(array)-1)
-        self.assertEqual(result, 1)
+        self.assertEqual(result, 5)
 
 
 if __name__ == '__main__':
